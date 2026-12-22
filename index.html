@@ -4,102 +4,388 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gangpur Elite U-19 League | Official Website</title>
+
+<meta name="description" content="Official website of Gangpur Elite U-19 League. Young Talent. One Vision. Excellence. Season 1 coming March 2027.">
+
+<meta name="keywords" content="Gangpur Elite, U19 Cricket League, Gangpur Cricket, Under 19 Cricket Tournament">
+
+<meta name="author" content="Gangpur Elite U-19 League">
+
 <meta name="theme-color" content="#080808">
-<title>Gangpur Elite U-19 League | Season 1</title>
-<meta name="description" content="Official website of Gangpur Elite U-19 League. Season 1 coming March 2027.">
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#090909;color:#fff;line-height:1.6}
-header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #b58b32}
-.logo{font-weight:900;color:#e5b849;font-size:19px}
-nav a{color:white;text-decoration:none;margin-left:18px;font-size:13px}
-.hero{text-align:center;padding:90px 18px 75px;background:radial-gradient(ellipse at top,#382b13,#090909 70%)}
-.hero small{color:#e5b849;letter-spacing:3px;font-weight:bold}
-.hero h1{font-size:clamp(38px,8vw,76px);line-height:1.1;margin:22px 0}
-.hero h1 span{color:#e5b849}
-.hero p{color:#bbb;max-width:550px;margin:15px auto}
-.btn{display:inline-block;margin-top:25px;padding:13px 25px;background:#d5a52f;color:#080808;text-decoration:none;font-weight:bold;border-radius:5px}
-section{padding:65px 7%;max-width:1100px;margin:auto}
-.section-title{text-align:center;color:#e5b849;font-size:27px;margin-bottom:25px}
-.about{text-align:center;color:#bbb;max-width:700px;margin:auto}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px;margin-top:30px}
-.card{background:#151515;border:1px solid #383020;padding:25px;border-radius:10px;text-align:center}
-.card h3{color:#e5b849;margin-bottom:10px}
-.card p{color:#aaa;font-size:14px}
-.status{display:inline-block;margin-top:12px;color:#e5b849;font-size:12px;font-weight:bold}
-.banner{background:#17130b;border-top:1px solid #806323;border-bottom:1px solid #806323;text-align:center;padding:45px 15px}
-.banner h2{font-size:32px;color:#e5b849}
-.banner p{color:#bbb}
-footer{text-align:center;padding:25px;color:#888;font-size:13px;border-top:1px solid #292929}
-@media(max-width:600px){
-header{flex-direction:column;gap:12px}
-nav a{margin:0 7px;font-size:12px}
-.hero{padding:65px 15px}
-section{padding:45px 6%}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    background: #101010;
+    border-bottom: 1px solid #b99a45;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.brand span {
+    color: #d6b45b;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d6b45b;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(180deg, #111 0%, #080808 100%);
+}
+
+.hero img {
+    width: 145px;
+    height: 145px;
+    object-fit: contain;
+    margin-bottom: 25px;
+}
+
+.tag {
+    color: #d6b45b;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 65px);
+    line-height: 1.15;
+    letter-spacing: 2px;
+    max-width: 850px;
+}
+
+.hero h1 span {
+    color: #d6b45b;
+}
+
+.hero p {
+    color: #aaa;
+    margin-top: 18px;
+    font-size: 16px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 13px 28px;
+    border: 1px solid #d6b45b;
+    color: #d6b45b;
+    text-decoration: none;
+    letter-spacing: 1px;
+    font-size: 13px;
+}
+
+.hero-btn:hover {
+    background: #d6b45b;
+    color: #080808;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-title span {
+    color: #d6b45b;
+}
+
+.section-subtitle {
+    color: #999;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about {
+    background: #101010;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
+    color: #bbb;
+    font-size: 16px;
+}
+
+.season-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.info-card {
+    background: #121212;
+    border: 1px solid #292929;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.info-card h3 {
+    color: #d6b45b;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #ddd;
+    font-size: 17px;
+}
+
+.updates {
+    background: #101010;
+}
+
+.update-card {
+    max-width: 700px;
+    margin: auto;
+    padding: 28px;
+    border-left: 3px solid #d6b45b;
+    background: #171717;
+}
+
+.update-card h3 {
+    color: #d6b45b;
+    margin-bottom: 8px;
+}
+
+.update-card p {
+    color: #aaa;
+}
+
+.registration {
+    text-align: center;
+}
+
+.registration-box {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 20px;
+    border: 1px solid #9b7d36;
+    background: #111;
+}
+
+.registration-box h3 {
+    color: #d6b45b;
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.registration-box p {
+    color: #aaa;
+}
+
+.contact {
+    background: #101010;
+    text-align: center;
+}
+
+.contact p {
+    color: #aaa;
+}
+
+footer {
+    text-align: center;
+    padding: 25px 15px;
+    background: #050505;
+    border-top: 1px solid #292929;
+    color: #777;
+    font-size: 13px;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">GANGPUR ELITE</div>
-<nav>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#season">Season 1</a>
-<a href="#contact">Contact</a>
-</nav>
+    <div class="brand">
+        <img src="logo.png" alt="Gangpur Elite Logo">
+        <h2>GANGPUR <span>ELITE</span></h2>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#season">Season 1</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<div class="hero" id="home">
-<small>OFFICIAL U-19 CRICKET TOURNAMENT</small>
-<h1>GANGPUR<br><span>ELITE</span></h1>
-<h2>U-19 LEAGUE</h2>
-<p>Young Talent. One Vision. Excellence.</p>
-<a href="#season" class="btn">EXPLORE SEASON 1</a>
-</div>
+<main>
 
-<section id="about">
-<h2 class="section-title">ABOUT THE LEAGUE</h2>
-<p class="about">
-Gangpur Elite U-19 League is an initiative to bring young cricket talents together, encourage sportsmanship and create opportunities for the next generation of cricketers.
-</p>
+<section class="hero" id="home">
+    <img src="logo.png" alt="Gangpur Elite U-19 League Logo">
+
+    <div class="tag">OFFICIAL U-19 CRICKET LEAGUE</div>
+
+    <h1>GANGPUR <span>ELITE</span><br>U-19 LEAGUE</h1>
+
+    <p>Young Talent. One Vision. Excellence.</p>
+
+    <a href="#season" class="hero-btn">EXPLORE SEASON 1</a>
 </section>
 
-<div class="banner" id="season">
-<h2>SEASON 1</h2>
-<p>THE JOURNEY BEGINS IN MARCH 2027</p>
-</div>
+<section class="about" id="about">
+    <h2 class="section-title">ABOUT THE <span>LEAGUE</span></h2>
+    <p class="section-subtitle">Building the next generation of cricket.</p>
 
-<section>
-<h2 class="section-title">TOURNAMENT UPDATES</h2>
-<div class="cards">
-<div class="card">
-<h3>Registration</h3>
-<p>Team registration information will be announced soon.</p>
-<span class="status">COMING SOON</span>
-</div>
-<div class="card">
-<h3>Participating Teams</h3>
-<p>Team announcements will be published here.</p>
-<span class="status">TO BE ANNOUNCED</span>
-</div>
-<div class="card">
-<h3>Match Schedule</h3>
-<p>Fixtures will be published before the tournament.</p>
-<span class="status">COMING SOON</span>
-</div>
-</div>
+    <div class="about-text">
+        Gangpur Elite U-19 League is a platform dedicated to young
+        cricketing talent. Our vision is to encourage emerging players,
+        promote competitive cricket and create opportunities for the
+        next generation of cricketers.
+        <br><br>
+        One platform. One vision. A new beginning.
+    </div>
 </section>
 
-<section id="contact">
-<h2 class="section-title">CONTACT</h2>
-<p class="about">For tournament updates and enquiries, stay connected with our official page.</p>
+<section id="season">
+    <h2 class="section-title">SEASON <span>01</span></h2>
+    <p class="section-subtitle">The beginning of something special.</p>
+
+    <div class="season-grid">
+        <div class="info-card">
+            <h3>SEASON</h3>
+            <p>Season 1</p>
+        </div>
+
+        <div class="info-card">
+            <h3>TOURNAMENT</h3>
+            <p>March 2027</p>
+        </div>
+
+        <div class="info-card">
+            <h3>CATEGORY</h3>
+            <p>Under 19</p>
+        </div>
+
+        <div class="info-card">
+            <h3>STATUS</h3>
+            <p>Coming Soon</p>
+        </div>
+    </div>
 </section>
+
+<section class="updates">
+    <h2 class="section-title">LATEST <span>UPDATES</span></h2>
+    <p class="section-subtitle">Official league announcements.</p>
+
+    <div class="update-card">
+        <h3>Season 1 Announcement</h3>
+        <p>
+            Gangpur Elite U-19 League Season 1 is scheduled for
+            March 2027. More official information will be announced soon.
+        </p>
+    </div>
+</section>
+
+<section class="registration">
+    <h2 class="section-title">REGISTRATION</h2>
+    <p class="section-subtitle">Your journey starts here.</p>
+
+    <div class="registration-box">
+        <h3>REGISTRATION COMING SOON</h3>
+        <p>
+            Registration details and participation information
+            will be announced through our official channels.
+        </p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">CONTACT <span>US</span></h2>
+    <p>For official enquiries and tournament updates.</p>
+    <p style="margin-top:15px;">GANGPUR ELITE U-19 LEAGUE</p>
+</section>
+
+</main>
 
 <footer>
-<p>© 2027 GANGPUR ELITE U-19 LEAGUE</p>
-<p>Official Website | Season 1</p>
+    © 2027 GANGPUR ELITE U-19 LEAGUE.
+    All Rights Reserved.
 </footer>
 
 </body>
