@@ -5,984 +5,757 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>GANGPUR ELITE LEAGUE U-19 | Official Website</title>
-<meta name="description" content="Official website of Gangpur Elite League U-19. Young Talent. One Vision. Excellence.">
-<meta name="keywords" content="Gangpur Elite League, Gangpur Cricket, Under 19 Cricket League">
-<meta name="theme-color" content="#09152e">
+<title>GANGPUR ELITE U-19 | Official Cricket League</title>
+<meta name="description" content="Official website of Gangpur Elite U-19 Cricket League. Young Talent. One Vision. Excellence.">
+<meta name="keywords" content="Gangpur Elite U19, Gangpur Cricket League, Under 19 Cricket">
+<meta name="theme-color" content="#0b1835">
 
 <style>
 :root {
-  --navy: #09152e;
-  --navy2: #102244;
-  --card: #162c52;
-  --blue: #2878ff;
-  --light: #68a5ff;
-  --red: #ff5364;
-  --white: #f5f8ff;
-  --muted: #b2bfd7;
-  --border: rgba(104,165,255,.25);
+    --navy: #0b1835;
+    --navy-light: #14264b;
+    --blue: #2878ff;
+    --gold: #F5B942;
+    --white: #ffffff;
+    --muted: #b9c4d8;
 }
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-  scroll-padding-top: 85px;
-}
+html { scroll-behavior: smooth; }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: var(--navy);
-  color: var(--white);
-  line-height: 1.6;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--navy);
+    color: var(--white);
+    line-height: 1.6;
 }
 
 /* HEADER */
 
 header {
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-  width: 100%;
-  padding: 12px 5%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  background: rgba(9,21,46,.98);
-  border-bottom: 1px solid var(--border);
-  backdrop-filter: blur(14px);
+    min-height: 90px;
+    padding: 14px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #09142c;
+    border-bottom: 1px solid rgba(245,185,66,.3);
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .brand {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
 .brand img {
-  width: 49px;
-  height: 49px;
-  object-fit: cover;
-  border-radius: 50%;
-  border: 2px solid var(--light);
-  background: #000;
-  padding: 2px;
-  flex-shrink: 0;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--gold);
 }
 
 .brand h2 {
-  color: white;
-  font-size: 15px;
-  font-weight: 900;
-  line-height: 1.3;
-  letter-spacing: .4px;
-}
-
-.highlight {
-  color: var(--red);
-}
-
-.menu-btn {
-  display: none;
-  padding: 6px 13px;
-  color: white;
-  background: var(--navy2);
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  font-size: 23px;
-  cursor: pointer;
+    color: white;
+    font-size: 17px;
+    letter-spacing: .5px;
+    font-weight: 800;
 }
 
 nav {
-  display: flex;
-  align-items: center;
-  gap: 20px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
 }
 
 nav a {
-  color: #e2eaff;
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: .5px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
 }
 
-nav a:hover {
-  color: var(--red);
+nav a:hover { color: var(--gold); }
+
+.menu-btn {
+    display: none;
+    background: var(--navy-light);
+    border: 1px solid #30476f;
+    color: white;
+    font-size: 27px;
+    padding: 5px 14px;
+    border-radius: 10px;
+    cursor: pointer;
 }
 
 /* HERO */
 
 .hero {
-  min-height: 560px;
-  padding: 85px 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
-  background:
-    radial-gradient(ellipse at 50% 30%, #204d94 0%, transparent 58%),
-    linear-gradient(145deg,#122448,#09152e 78%);
+    min-height: 760px;
+    padding: 100px 20px 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 50% 45%, #1d4078 0%, #10264d 36%, #0b1835 72%);
 }
 
 .hero::before {
-  content: "";
-  position: absolute;
-  width: 360px;
-  height: 360px;
-  border: 1px solid rgba(104,165,255,.14);
-  border-radius: 50%;
-  box-shadow:
-    0 0 0 50px rgba(104,165,255,.035),
-    0 0 0 100px rgba(104,165,255,.025);
-  pointer-events: none;
+    content: "";
+    position: absolute;
+    width: 620px;
+    height: 620px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 45px rgba(255,255,255,.015),
+      0 0 0 90px rgba(255,255,255,.012);
 }
 
 .hero-content {
-  position: relative;
-  z-index: 1;
-  max-width: 900px;
+    position: relative;
+    z-index: 1;
+    max-width: 950px;
 }
 
-/* LOCATION */
-
-.hero-location {
-  color: var(--red);
-  font-size: 13px;
-  font-weight: 900;
-  letter-spacing: 1px;
-  margin-bottom: 20px;
-  text-transform: uppercase;
+.location {
+    color: var(--gold);
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: .7px;
+    margin-bottom: 32px;
 }
 
-.hero-tag {
-  color: var(--light);
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: 3px;
-  margin-bottom: 23px;
+.tag {
+    color: #83b5ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 24px;
 }
 
 .hero h1 {
-  font-size: clamp(36px,7vw,70px);
-  font-weight: 900;
-  line-height: 1.13;
-  letter-spacing: 1px;
+    font-size: clamp(43px, 8vw, 82px);
+    line-height: 1.08;
+    font-weight: 900;
+    letter-spacing: -2px;
+    text-transform: uppercase;
 }
 
-.hero p {
-  color: var(--red);
-  font-size: 17px;
-  font-weight: 800;
-  margin-top: 22px;
+.highlight { color: var(--gold); }
+
+.hero-description {
+    color: var(--gold);
+    font-size: clamp(17px, 3vw, 23px);
+    font-weight: bold;
+    margin-top: 35px;
 }
 
 .hero-buttons {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 35px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 45px;
 }
 
-.primary-btn,
-.secondary-btn {
-  display: inline-block;
-  padding: 15px 25px;
-  border-radius: 7px;
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: .7px;
-  transition: .3s;
+.hero-btn {
+    display: inline-block;
+    padding: 16px 27px;
+    border-radius: 12px;
+    background: var(--blue);
+    border: 2px solid var(--blue);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: .5px;
+    transition: .3s;
 }
 
-.primary-btn {
-  color: white;
-  background: var(--blue);
-  box-shadow: 0 8px 25px rgba(40,120,255,.3);
+.hero-btn:hover { transform: translateY(-3px); }
+
+.hero-btn.secondary {
+    background: transparent;
+    border-color: var(--gold);
+    color: var(--gold);
 }
 
-.secondary-btn {
-  color: white;
-  border: 1px solid var(--red);
-  background: rgba(9,21,46,.3);
-}
-
-.primary-btn:hover {
-  background: #5595ff;
-  transform: translateY(-3px);
-}
-
-.secondary-btn:hover {
-  background: rgba(255,83,100,.12);
-  transform: translateY(-3px);
+.hero-btn.register {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: #101a30;
 }
 
 /* COMMON SECTIONS */
 
-section {
-  padding: 75px 7%;
-}
+section { padding: 85px 8%; }
 
 .section-title {
-  text-align: center;
-  font-size: clamp(27px,4vw,36px);
-  font-weight: 900;
-  letter-spacing: .5px;
-  margin-bottom: 10px;
-}
-
-.section-title .highlight {
-  color: var(--red);
+    text-align: center;
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 900;
+    margin-bottom: 14px;
 }
 
 .section-subtitle {
-  text-align: center;
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 600;
-  margin-bottom: 38px;
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 42px;
 }
 
-/* ABOUT */
+.about { background: #0e1d3b; }
 
-.about {
-  background: #0d1b38;
-}
-
-.about-content {
-  max-width: 850px;
-  margin: auto;
-  text-align: center;
-  color: #d0daed;
-  font-size: 16px;
-  font-weight: 600;
-  line-height: 2;
+.about-text {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #c5cee0;
+    font-size: 17px;
 }
 
 /* SEASON */
 
-.season {
-  background: var(--navy);
-}
-
-.season-banner {
-  max-width: 1000px;
-  margin: 0 auto 23px;
-  padding: 25px 15px;
-  text-align: center;
-  border: 1px solid var(--border);
-  border-radius: 13px;
-  background: linear-gradient(120deg,#193a72,#102448);
-}
-
-.season-banner h3 {
-  font-size: 22px;
-  font-weight: 900;
-}
-
-.season-banner p {
-  color: var(--red);
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: 2px;
-  margin-top: 5px;
-}
-
 .season-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
-  gap: 18px;
-  max-width: 1000px;
-  margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: auto;
 }
 
 .info-card {
-  padding: 27px 15px;
-  text-align: center;
-  border-radius: 12px;
-  border: 1px solid var(--border);
-  background: linear-gradient(145deg,#172e59,#10203f);
-  transition: .3s;
+    background: #122448;
+    border: 1px solid #2c4269;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 15px;
+    transition: .3s;
 }
 
 .info-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--red);
+    border-color: var(--gold);
+    transform: translateY(-4px);
 }
 
 .info-card h3 {
-  color: var(--red);
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: 2px;
-  margin-bottom: 10px;
+    color: var(--gold);
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
 }
 
 .info-card p {
-  color: white;
-  font-size: 18px;
-  font-weight: 900;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
 }
 
 /* APPROVED PLAYERS */
 
-.players-section {
-  max-width: 1050px;
-  margin: 60px auto 0;
-  padding: 40px 22px;
-  border: 1px solid var(--border);
-  border-radius: 16px;
-  background: linear-gradient(145deg,#14294f,#0d1b38);
-}
+.players-section { background: #0e1d3b; }
 
 .player-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(175px,1fr));
-  gap: 18px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 18px;
+    max-width: 1000px;
+    margin: auto;
 }
 
 .player-card {
-  padding: 12px;
-  text-align: center;
-  background: #192f56;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  transition: .3s;
-  overflow: hidden;
-}
-
-.player-card:hover {
-  transform: translateY(-5px);
-  border-color: var(--red);
+    background: #101f3d;
+    border: 1px solid #30466d;
+    border-radius: 15px;
+    padding: 14px;
+    text-align: center;
+    overflow: hidden;
 }
 
 .player-card img {
-  width: 100%;
-  height: 205px;
-  object-fit: cover;
-  border-radius: 9px;
-  background: #20375f;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
 .player-card h3 {
-  color: white;
-  font-size: 17px;
-  font-weight: 900;
-  margin-top: 12px;
-  overflow-wrap: anywhere;
+    color: white;
+    margin: 12px 0 4px;
+    font-size: 17px;
 }
 
 .player-card p {
-  color: var(--red);
-  font-size: 12px;
-  font-weight: 800;
-  margin-top: 4px;
-}
-
-.player-placeholder {
-  height: 205px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #20375f;
-  border-radius: 9px;
-  color: var(--red);
-  font-size: 42px;
-}
-
-.player-message {
-  grid-column: 1/-1;
-  text-align: center;
-  color: var(--muted);
-  font-weight: 700;
-  padding: 25px 10px;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
 }
 
 /* UPDATES */
 
-.updates {
-  background: #0d1b38;
-}
+.updates { background: #0b1835; }
 
 .update-card {
-  max-width: 760px;
-  margin: auto;
-  padding: 28px;
-  background: #15294d;
-  border: 1px solid var(--border);
-  border-left: 5px solid var(--red);
-  border-radius: 11px;
+    max-width: 750px;
+    margin: auto;
+    padding: 30px;
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    background: #14264b;
 }
 
 .update-card h3 {
-  color: var(--red);
-  font-size: 20px;
-  font-weight: 900;
-  margin-bottom: 10px;
+    color: var(--gold);
+    margin-bottom: 10px;
 }
 
-.update-card p {
-  color: #c5d1e5;
-  font-size: 14px;
-  font-weight: 600;
-}
+.update-card p { color: #c5cee0; }
 
 /* REGISTRATION */
 
+.registration {
+    text-align: center;
+    background: #0e1d3b;
+}
+
 .registration-box {
-  max-width: 700px;
-  margin: auto;
-  padding: 40px 20px;
-  text-align: center;
-  border: 1px solid var(--border);
-  border-radius: 14px;
-  background: linear-gradient(145deg,#172e59,#10203f);
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 22px;
+    border: 1px solid var(--gold);
+    border-radius: 15px;
+    background: #122448;
 }
 
 .registration-box h3 {
-  color: var(--red);
-  font-size: 24px;
-  font-weight: 900;
-  margin-bottom: 12px;
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 12px;
 }
 
 .registration-box p {
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 600;
+    color: #c5cee0;
+    margin-bottom: 25px;
 }
 
 /* CONTACT */
 
 .contact {
-  background: #0d1b38;
-  text-align: center;
+    background: #0b1835;
+    text-align: center;
 }
 
-.contact p {
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 600;
-}
+.contact p { color: #c5cee0; }
 
 .facebook-btn {
-  display: inline-block;
-  margin-top: 22px;
-  padding: 14px 28px;
-  background: var(--red);
-  color: white;
-  border-radius: 7px;
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 900;
-  letter-spacing: 1px;
+    display: inline-block;
+    margin-top: 24px;
+    padding: 14px 28px;
+    border: 2px solid var(--gold);
+    border-radius: 10px;
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
 }
 
 .facebook-btn:hover {
-  background: #e83d50;
+    background: var(--gold);
+    color: #101a30;
 }
 
 /* FOOTER */
 
 footer {
-  padding: 26px 15px;
-  text-align: center;
-  background: #071027;
-  border-top: 1px solid var(--border);
-  color: #a4b5d3;
-  font-size: 12px;
-  font-weight: 700;
+    text-align: center;
+    padding: 25px 15px;
+    background: #071127;
+    border-top: 1px solid #263b60;
+    color: #9ba9c2;
+    font-size: 13px;
 }
 
 /* MOBILE */
 
-@media(max-width:700px) {
+@media(max-width: 700px) {
+    header {
+        padding: 13px 4%;
+        min-height: 85px;
+    }
 
-  header {
-    padding: 11px 4%;
-  }
+    .brand img {
+        width: 54px;
+        height: 54px;
+    }
 
-  .brand {
-    gap: 9px;
-  }
+    .brand h2 { font-size: 15px; }
 
-  .brand img {
-    width: 47px;
-    height: 47px;
-  }
+    .menu-btn { display: block; }
 
-  .brand h2 {
-    font-size: 13px;
-    letter-spacing: .2px;
-  }
+    nav {
+        display: none;
+        position: absolute;
+        top: 84px;
+        left: 0;
+        width: 100%;
+        padding: 22px;
+        background: #09142c;
+        flex-direction: column;
+        gap: 20px;
+        border-bottom: 1px solid var(--gold);
+    }
 
-  .menu-btn {
-    display: block;
-  }
+    nav.show { display: flex; }
 
-  nav {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 100%;
-    padding: 12px 6%;
-    background: #0d1b38;
-    border-bottom: 1px solid var(--border);
-    flex-direction: column;
-    gap: 0;
-  }
+    nav a { font-size: 15px; }
 
-  nav.open {
-    display: flex;
-  }
+    .hero {
+        min-height: 700px;
+        padding: 85px 18px;
+    }
 
-  nav a {
-    padding: 13px 5px;
-    border-bottom: 1px solid rgba(255,255,255,.08);
-    font-size: 13px;
-  }
+    .hero::before {
+        width: 460px;
+        height: 460px;
+    }
 
-  .hero {
-    min-height: 500px;
-    padding: 75px 16px;
-  }
+    .location {
+        font-size: 15px;
+        margin-bottom: 28px;
+    }
 
-  .hero-location {
-    font-size: 11px;
-    letter-spacing: .5px;
-  }
+    .tag {
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
 
-  .hero-tag {
-    font-size: 10px;
-    letter-spacing: 2px;
-  }
+    .hero h1 {
+        font-size: clamp(43px, 11vw, 58px);
+        letter-spacing: -1px;
+    }
 
-  .hero h1 {
-    font-size: clamp(35px,9vw,52px);
-  }
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
 
-  .hero p {
-    font-size: 14px;
-  }
+    .hero-btn { width: min(100%, 270px); }
 
-  .hero-buttons {
-    gap: 11px;
-  }
+    section { padding: 65px 6%; }
 
-  .primary-btn,
-  .secondary-btn {
-    padding: 14px 16px;
-    font-size: 11px;
-  }
+    .player-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 
-  section {
-    padding: 58px 6%;
-  }
-
-  .players-section {
-    padding: 30px 13px;
-  }
-
-  .player-grid {
-    grid-template-columns: repeat(2,minmax(0,1fr));
-    gap: 11px;
-  }
-
-  .player-card {
-    padding: 9px;
-  }
-
-  .player-card img,
-  .player-placeholder {
-    height: 155px;
-  }
-
-  .player-card h3 {
-    font-size: 14px;
-  }
+    .player-card img { height: 155px; }
 }
 
-@media(max-width:360px) {
-
-  .brand h2 {
-    font-size: 11px;
-  }
-
-  .brand img {
-    width: 43px;
-    height: 43px;
-  }
-
-  .player-card img,
-  .player-placeholder {
-    height: 135px;
-  }
+@media(max-width: 360px) {
+    .brand h2 { font-size: 13px; }
+    .player-grid { grid-template-columns: 1fr; }
 }
 </style>
 </head>
 
 <body>
 
-<!-- HEADER -->
-
 <header>
+    <div class="brand">
+        <img src="logo.png" alt="Gangpur Elite Logo">
+        <h2>GANGPUR ELITE LEAGUE U-19</h2>
+    </div>
 
-  <div class="brand">
-    <img src="logo.png" alt="Gangpur Elite League Logo">
-    <h2>GANGPUR ELITE <span class="highlight">LEAGUE U-19</span></h2>
-  </div>
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">☰</button>
 
-  <button class="menu-btn" id="menu-btn"
-    aria-label="Open menu"
-    aria-expanded="false">☰</button>
-
-  <nav id="main-nav">
-    <a href="#home">HOME</a>
-    <a href="#about">ABOUT</a>
-    <a href="#season">SEASON 1</a>
-    <a href="#updates">UPDATES</a>
-    <a href="#contact">CONTACT</a>
-  </nav>
-
+    <nav id="mainNav">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#season" onclick="closeMenu()">Season 1</a>
+        <a href="#approved-players" onclick="closeMenu()">Players</a>
+        <a href="#updates" onclick="closeMenu()">Updates</a>
+        <a href="#registration" onclick="closeMenu()">Registration</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+    </nav>
 </header>
 
 <main>
 
-<!-- HERO: NO LARGE LOGO -->
+<!-- HOMEPAGE -->
 
 <section class="hero" id="home">
+    <div class="hero-content">
 
-  <div class="hero-content">
+        <div class="location">
+            📍 GANGPUR PRIMARY SCHOOL GROUND
+        </div>
 
-    <div class="hero-location">
-      📍 GANGPUR PRIMARY SCHOOL GROUND
+        <div class="tag">
+            OFFICIAL UNDER-19 CRICKET LEAGUE
+        </div>
+
+        <h1>
+            GANGPUR <span class="highlight">ELITE</span><br>
+            LEAGUE U-19
+        </h1>
+
+        <p class="hero-description">
+            Young Talent. One Vision. Excellence.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#season" class="hero-btn">
+                EXPLORE SEASON 1
+            </a>
+
+            <a href="#updates" class="hero-btn secondary">
+                LATEST UPDATES
+            </a>
+
+            <a href="https://forms.gle/ZHUuwrztAfqRUCnU9"
+               class="hero-btn register"
+               target="_blank"
+               rel="noopener noreferrer">
+                REGISTER NOW
+            </a>
+        </div>
+
     </div>
-
-    <div class="hero-tag">
-      OFFICIAL UNDER-19 CRICKET LEAGUE
-    </div>
-
-    <h1>
-      GANGPUR <span class="highlight">ELITE</span><br>
-      LEAGUE U-19
-    </h1>
-
-    <p>Young Talent. One Vision. Excellence.</p>
-
-    <div class="hero-buttons">
-      <a href="#season" class="primary-btn">
-        EXPLORE SEASON 1
-      </a>
-
-      <a href="#updates" class="secondary-btn">
-        LATEST UPDATES
-      </a>
-    </div>
-
-  </div>
-
 </section>
 
 <!-- ABOUT -->
 
 <section class="about" id="about">
+    <h2 class="section-title">
+        ABOUT THE <span class="highlight">LEAGUE</span>
+    </h2>
 
-  <h2 class="section-title">
-    ABOUT THE <span class="highlight">LEAGUE</span>
-  </h2>
+    <p class="section-subtitle">
+        Building the next generation of cricket.
+    </p>
 
-  <p class="section-subtitle">
-    Building the next generation of cricket.
-  </p>
+    <div class="about-text">
+        Gangpur Elite U-19 League is a platform dedicated to
+        young cricketing talent. Our vision is to encourage
+        emerging players, promote competitive cricket and
+        create opportunities for the next generation of cricketers.
 
-  <div class="about-content">
-    Gangpur Elite League U-19 is a platform dedicated to
-    young cricketing talent.
+        <br><br>
 
-    Our vision is to encourage emerging players, promote
-    competitive cricket and create opportunities for the
-    next generation of cricketers.
-
-    <br><br>
-
-    One platform. One vision. A new beginning.
-  </div>
-
+        One platform. One vision. A new beginning.
+    </div>
 </section>
 
 <!-- SEASON 1 -->
 
-<section class="season" id="season">
-
-  <h2 class="section-title">
-    SEASON <span class="highlight">01</span>
-  </h2>
-
-  <p class="section-subtitle">
-    The beginning of something special.
-  </p>
-
-  <div class="season-banner">
-    <h3>GANGPUR ELITE LEAGUE U-19</h3>
-    <p>SEASON 1 · OFFICIAL LEAGUE</p>
-  </div>
-
-  <div class="season-grid">
-
-    <div class="info-card">
-      <h3>SEASON</h3>
-      <p>Season 1</p>
-    </div>
-
-    <div class="info-card">
-      <h3>TOURNAMENT DATE</h3>
-      <p>To Be Announced</p>
-    </div>
-
-    <div class="info-card">
-      <h3>VENUE</h3>
-      <p>Gangpur Primary School Ground</p>
-    </div>
-
-    <div class="info-card">
-      <h3>STATUS</h3>
-      <p>Coming Soon</p>
-    </div>
-
-  </div>
-
-  <!-- APPROVED PLAYERS -->
-
-  <div class="players-section" id="approved-players">
-
+<section id="season">
     <h2 class="section-title">
-      APPROVED <span class="highlight">PLAYERS</span>
+        SEASON <span class="highlight">01</span>
     </h2>
 
     <p class="section-subtitle">
-      Official player profiles of Season 1.
+        The beginning of something special.
+    </p>
+
+    <div class="season-grid">
+
+        <div class="info-card">
+            <h3>SEASON</h3>
+            <p>Season 1</p>
+        </div>
+
+        <div class="info-card">
+            <h3>TOURNAMENT DATE</h3>
+            <p>To Be Announced</p>
+        </div>
+
+        <div class="info-card">
+            <h3>VENUE</h3>
+            <p>Gangpur Primary School Ground</p>
+        </div>
+
+        <div class="info-card">
+            <h3>STATUS</h3>
+            <p>Coming Soon</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- APPROVED PLAYERS -->
+
+<section class="players-section" id="approved-players">
+    <h2 class="section-title">
+        APPROVED <span class="highlight">PLAYERS</span>
+    </h2>
+
+    <p class="section-subtitle">
+        Official Season 1 player profiles.
     </p>
 
     <div id="player-list" class="player-grid">
-      <p class="player-message">
-        Loading approved players...
-      </p>
+        <p>Loading approved players...</p>
     </div>
-
-  </div>
-
 </section>
 
 <!-- UPDATES -->
 
 <section class="updates" id="updates">
+    <h2 class="section-title">
+        LATEST <span class="highlight">UPDATES</span>
+    </h2>
 
-  <h2 class="section-title">
-    LATEST <span class="highlight">UPDATES</span>
-  </h2>
-
-  <p class="section-subtitle">
-    Stay connected for official announcements.
-  </p>
-
-  <div class="update-card">
-
-    <h3>Season 1 – Coming Soon</h3>
-
-    <p>
-      Gangpur Elite League U-19 Season 1 is coming soon.
-      Official tournament details and important announcements
-      will be published through our official channels.
+    <p class="section-subtitle">
+        Stay connected for official announcements.
     </p>
 
-  </div>
+    <div class="update-card">
+        <h3>Season 1 – Coming Soon</h3>
 
+        <p>
+            Gangpur Elite U-19 League Season 1 is coming soon.
+            The official tournament date, team details and other
+            important announcements will be shared through
+            our official channels.
+        </p>
+    </div>
 </section>
 
 <!-- REGISTRATION -->
 
-<section class="registration">
+<section class="registration" id="registration">
+    <h2 class="section-title">
+        PLAYER <span class="highlight">REGISTRATION</span>
+    </h2>
 
-  <h2 class="section-title">
-    PLAYER <span class="highlight">REGISTRATION</span>
-  </h2>
-
-  <p class="section-subtitle">
-    Your journey starts here.
-  </p>
-
-  <div class="registration-box">
-
-    <h3>REGISTRATION COMING SOON</h3>
-
-    <p>
-      Player registration has not started yet.
-      Stay connected for official announcements.
+    <p class="section-subtitle">
+        Your journey starts here.
     </p>
 
-  </div>
+    <div class="registration-box">
+        <h3>REGISTER FOR SEASON 1</h3>
 
+        <p>
+            Interested players can submit their registration
+            through our official player registration form.
+        </p>
+
+        <a href="https://forms.gle/ZHUuwrztAfqRUCnU9"
+           class="hero-btn register"
+           target="_blank"
+           rel="noopener noreferrer">
+            REGISTER NOW
+        </a>
+    </div>
 </section>
 
 <!-- CONTACT -->
 
 <section class="contact" id="contact">
+    <h2 class="section-title">
+        CONTACT <span class="highlight">US</span>
+    </h2>
 
-  <h2 class="section-title">
-    CONTACT <span class="highlight">US</span>
-  </h2>
+    <p>
+        Follow our official Facebook page for league updates.
+    </p>
 
-  <p>
-    Follow our official Facebook page for league updates.
-  </p>
-
-  <a
-    class="facebook-btn"
-    href="https://www.facebook.com/share/1CYrcd3ceR/"
-    target="_blank"
-    rel="noopener noreferrer">
-    FOLLOW US ON FACEBOOK
-  </a>
-
+    <a class="facebook-btn"
+       href="https://www.facebook.com/share/1CYrcd3ceR/"
+       target="_blank"
+       rel="noopener noreferrer">
+        FOLLOW US ON FACEBOOK
+    </a>
 </section>
 
 </main>
 
 <footer>
-  © GANGPUR ELITE LEAGUE U-19. ALL RIGHTS RESERVED.
+    © GANGPUR ELITE U-19 LEAGUE.
+    All Rights Reserved.
 </footer>
 
 <script>
 
-/* MOBILE NAVIGATION */
+/* MOBILE MENU */
 
-const menuBtn = document.getElementById("menu-btn");
-const mainNav = document.getElementById("main-nav");
+function toggleMenu() {
+    document.getElementById("mainNav").classList.toggle("show");
+}
 
-menuBtn.addEventListener("click", () => {
+function closeMenu() {
+    document.getElementById("mainNav").classList.remove("show");
+}
 
-  const isOpen = mainNav.classList.toggle("open");
+/* GOOGLE SHEETS APPROVED PLAYER API */
 
-  menuBtn.setAttribute("aria-expanded", String(isOpen));
-  menuBtn.textContent = isOpen ? "✕" : "☰";
-
-});
-
-mainNav.querySelectorAll("a").forEach(link => {
-
-  link.addEventListener("click", () => {
-
-    mainNav.classList.remove("open");
-    menuBtn.setAttribute("aria-expanded", "false");
-    menuBtn.textContent = "☰";
-
-  });
-
-});
-
-/* GOOGLE SHEETS PLAYER DATABASE */
-
-const API_URL =
-"https://script.google.com/macros/s/AKfycbyFIiUWpXji491GWNR9qVibmEtd4i_P9jurWryQop6EblJx6EfBYVsjpH-rMb-3QoYSfQ/exec";
-
-const playerList = document.getElementById("player-list");
+const API_URL = "https://script.google.com/macros/s/AKfycbyFIiUWpXji491GWNR9qVibmEtd4i_P9jurWryQop6EblJx6EfBYVsjpH-rMb-3QoYSfQ/exec";
 
 fetch(API_URL)
+    .then(response => {
+        if (!response.ok) {
+            throw new Error("Network response error");
+        }
+        return response.json();
+    })
+    .then(players => {
+        const list = document.getElementById("player-list");
+        list.textContent = "";
 
-  .then(response => {
+        if (!Array.isArray(players) || players.length === 0) {
+            list.textContent = "No approved players yet.";
+            return;
+        }
 
-    if (!response.ok) {
-      throw new Error("API request failed");
-    }
+        players.forEach(player => {
+            const card = document.createElement("div");
+            card.className = "player-card";
 
-    return response.json();
+            const img = document.createElement("img");
+            img.alt = player.name || "Player Photo";
 
-  })
+            const photo = String(player.photo || "");
+            const fileId = photo.match(/[-\w]{25,}/);
 
-  .then(players => {
+            if (fileId) {
+                img.src =
+                    "https://drive.google.com/uc?export=view&id=" +
+                    fileId[0];
+            } else {
+                img.style.display = "none";
+            }
 
-    playerList.innerHTML = "";
+            img.onerror = () => {
+                img.style.display = "none";
+            };
 
-    if (!Array.isArray(players) || players.length === 0) {
+            const name = document.createElement("h3");
+            name.textContent = player.name || "Player";
 
-      playerList.innerHTML =
-        '<p class="player-message">No approved players yet.</p>';
+            const id = document.createElement("p");
+            id.textContent = player.playerId || "";
 
-      return;
-
-    }
-
-    players.forEach(player => {
-
-      const card = document.createElement("div");
-      card.className = "player-card";
-
-      const photoBox = document.createElement("div");
-      const photo = String(player.photo || "");
-
-      const fileIdMatch = photo.match(/[-\w]{25,}/);
-
-      if (fileIdMatch) {
-
-        const img = document.createElement("img");
-
-        img.alt = "Photo of " + player.name;
-
-        img.src =
-          "https://drive.google.com/thumbnail?id=" +
-          fileIdMatch[0] + "&sz=w600";
-
-        img.onerror = () => {
-
-          img.remove();
-          photoBox.className = "player-placeholder";
-          photoBox.textContent = "🏏";
-
-        };
-
-        photoBox.appendChild(img);
-
-      } else {
-
-        photoBox.className = "player-placeholder";
-        photoBox.textContent = "🏏";
-
-      }
-
-      const name = document.createElement("h3");
-      name.textContent = player.name || "Player";
-
-      const id = document.createElement("p");
-      id.textContent =
-        "PLAYER ID: " + (player.playerId || "Pending");
-
-      card.append(photoBox, name, id);
-
-      playerList.appendChild(card);
-
+            card.append(img, name, id);
+            list.appendChild(card);
+        });
+    })
+    .catch(error => {
+        document.getElementById("player-list").textContent =
+            "Unable to load players. Please try again later.";
     });
-
-  })
-
-  .catch(error => {
-
-    playerList.innerHTML =
-      '<p class="player-message">Unable to load players. Please try again later.</p>';
-
-    console.error(error);
-
-  });
 
 </script>
 
