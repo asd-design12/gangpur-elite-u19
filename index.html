@@ -420,5 +420,40 @@ footer {
     All Rights Reserved.
 </footer>
 
-</body>
+<section id="approved-players">
+  <h2>APPROVED PLAYERS</h2>
+  <div id="player-list">Loading players...</div>
+</section>
+
+<script>
+const API_URL = "https://script.google.com/macros/s/AKfycbyFIiUWpXji491GWNR9qVibmEtd4i_P9jurWryQop6EblJx6EfBYVsjpH-rMb-3QoYSfQ/exec";
+
+fetch(API_URL)
+  .then(response => response.json())
+  .then(players => {
+    const list = document.getElementById("player-list");
+    list.textContent = "";
+
+    if (players.length === 0) {
+      list.textContent = "No approved players yet.";
+      return;
+    }
+
+    players.forEach(player => {
+      const card = document.createElement("div");
+      const name = document.createElement("h3");
+      const id = document.createElement("p");
+
+      name.textContent = player.name;
+      id.textContent = player.playerId;
+
+      card.append(name, id);
+      list.appendChild(card);
+    });
+  })
+  .catch(() => {
+    document.getElementById("player-list").textContent =
+      "Unable to load players.";
+  });
+</script></body>
 </html>
