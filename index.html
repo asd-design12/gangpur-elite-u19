@@ -7,6 +7,7 @@
 
 <title>GANGPUR ELITE LEAGUE U-19 | Official Website</title>
 <meta name="description" content="Official website of Gangpur Elite League U-19. Young Talent. One Vision. Excellence.">
+<meta name="keywords" content="Gangpur Elite League, Gangpur Cricket, Under 19 Cricket League">
 <meta name="theme-color" content="#09152e">
 
 <style>
@@ -16,6 +17,7 @@
   --card: #162c52;
   --blue: #2878ff;
   --light: #68a5ff;
+  --red: #ff5364;
   --white: #f5f8ff;
   --muted: #b2bfd7;
   --border: rgba(104,165,255,.25);
@@ -83,7 +85,7 @@ header {
 }
 
 .highlight {
-  color: var(--light);
+  color: var(--red);
 }
 
 .menu-btn {
@@ -112,14 +114,14 @@ nav a {
 }
 
 nav a:hover {
-  color: var(--light);
+  color: var(--red);
 }
 
-/* HERO - NO LOGO HERE */
+/* HERO */
 
 .hero {
   min-height: 560px;
-  padding: 90px 20px;
+  padding: 85px 20px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -150,6 +152,17 @@ nav a:hover {
   max-width: 900px;
 }
 
+/* LOCATION */
+
+.hero-location {
+  color: var(--red);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
 .hero-tag {
   color: var(--light);
   font-size: 12px;
@@ -166,9 +179,9 @@ nav a:hover {
 }
 
 .hero p {
-  color: #d1dcf1;
+  color: var(--red);
   font-size: 17px;
-  font-weight: 700;
+  font-weight: 800;
   margin-top: 22px;
 }
 
@@ -199,8 +212,8 @@ nav a:hover {
 }
 
 .secondary-btn {
-  color: var(--light);
-  border: 1px solid var(--blue);
+  color: white;
+  border: 1px solid var(--red);
   background: rgba(9,21,46,.3);
 }
 
@@ -210,7 +223,7 @@ nav a:hover {
 }
 
 .secondary-btn:hover {
-  background: rgba(40,120,255,.15);
+  background: rgba(255,83,100,.12);
   transform: translateY(-3px);
 }
 
@@ -226,6 +239,10 @@ section {
   font-weight: 900;
   letter-spacing: .5px;
   margin-bottom: 10px;
+}
+
+.section-title .highlight {
+  color: var(--red);
 }
 
 .section-subtitle {
@@ -274,9 +291,9 @@ section {
 }
 
 .season-banner p {
-  color: #d1e1ff;
+  color: var(--red);
   font-size: 12px;
-  font-weight: 800;
+  font-weight: 900;
   letter-spacing: 2px;
   margin-top: 5px;
 }
@@ -300,11 +317,11 @@ section {
 
 .info-card:hover {
   transform: translateY(-5px);
-  border-color: var(--blue);
+  border-color: var(--red);
 }
 
 .info-card h3 {
-  color: var(--light);
+  color: var(--red);
   font-size: 12px;
   font-weight: 900;
   letter-spacing: 2px;
@@ -346,7 +363,7 @@ section {
 
 .player-card:hover {
   transform: translateY(-5px);
-  border-color: var(--blue);
+  border-color: var(--red);
 }
 
 .player-card img {
@@ -366,7 +383,7 @@ section {
 }
 
 .player-card p {
-  color: var(--light);
+  color: var(--red);
   font-size: 12px;
   font-weight: 800;
   margin-top: 4px;
@@ -379,7 +396,7 @@ section {
   justify-content: center;
   background: #20375f;
   border-radius: 9px;
-  color: var(--light);
+  color: var(--red);
   font-size: 42px;
 }
 
@@ -403,12 +420,12 @@ section {
   padding: 28px;
   background: #15294d;
   border: 1px solid var(--border);
-  border-left: 5px solid var(--blue);
+  border-left: 5px solid var(--red);
   border-radius: 11px;
 }
 
 .update-card h3 {
-  color: var(--light);
+  color: var(--red);
   font-size: 20px;
   font-weight: 900;
   margin-bottom: 10px;
@@ -433,7 +450,7 @@ section {
 }
 
 .registration-box h3 {
-  color: var(--light);
+  color: var(--red);
   font-size: 24px;
   font-weight: 900;
   margin-bottom: 12px;
@@ -462,7 +479,7 @@ section {
   display: inline-block;
   margin-top: 22px;
   padding: 14px 28px;
-  background: var(--blue);
+  background: var(--red);
   color: white;
   border-radius: 7px;
   text-decoration: none;
@@ -472,7 +489,7 @@ section {
 }
 
 .facebook-btn:hover {
-  background: #5595ff;
+  background: #e83d50;
 }
 
 /* FOOTER */
@@ -541,6 +558,11 @@ footer {
     padding: 75px 16px;
   }
 
+  .hero-location {
+    font-size: 11px;
+    letter-spacing: .5px;
+  }
+
   .hero-tag {
     font-size: 10px;
     letter-spacing: 2px;
@@ -592,6 +614,7 @@ footer {
 }
 
 @media(max-width:360px) {
+
   .brand h2 {
     font-size: 11px;
   }
@@ -610,6 +633,8 @@ footer {
 </head>
 
 <body>
+
+<!-- HEADER -->
 
 <header>
 
@@ -639,6 +664,10 @@ footer {
 <section class="hero" id="home">
 
   <div class="hero-content">
+
+    <div class="hero-location">
+      📍 GANGPUR PRIMARY SCHOOL GROUND
+    </div>
 
     <div class="hero-tag">
       OFFICIAL UNDER-19 CRICKET LEAGUE
@@ -723,7 +752,7 @@ footer {
 
     <div class="info-card">
       <h3>VENUE</h3>
-      <p>To Be Announced</p>
+      <p>Gangpur Primary School Ground</p>
     </div>
 
     <div class="info-card">
