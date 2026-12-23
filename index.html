@@ -289,6 +289,39 @@ footer {
     }
 }
 </style>
+<style>
+.player-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+  padding: 15px 0;
+}
+
+.player-card {
+  background: #171717;
+  border: 1px solid #444;
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+  color: white;
+}
+
+.player-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.player-card h3 {
+  margin: 10px 0 5px;
+}
+
+.player-card p {
+  color: #bbb;
+  font-size: 13px;
+}
+</style>
 </head>
 
 <body>
@@ -422,9 +455,10 @@ footer {
 
 <section id="approved-players">
   <h2>APPROVED PLAYERS</h2>
-  <div id="player-list">Loading players...</div>
+  <div id="player-list" class="player-grid">
+  <p>Loading approved players...</p>
+  </div>
 </section>
-
 <script>
 const API_URL = "https://script.google.com/macros/s/AKfycbyFIiUWpXji491GWNR9qVibmEtd4i_P9jurWryQop6EblJx6EfBYVsjpH-rMb-3QoYSfQ/exec";
 
@@ -441,13 +475,31 @@ fetch(API_URL)
 
     players.forEach(player => {
       const card = document.createElement("div");
-      const name = document.createElement("h3");
-      const id = document.createElement("p");
+      card.className = "player-card";
 
+      const img = document.createElement("img");
+      img.alt = player.name || "Player Photo";
+
+      const photo = String(player.photo || "");
+      const fileId = photo.match(/[-\w]{25,}/);
+
+      if (fileId) {
+        img.src = "https://drive.google.com/uc?export=view&id=" + fileId[0];
+      } else {
+        img.style.display = "none";
+      }
+
+      img.onerror = () => {
+        img.style.display = "none";
+      };
+
+      const name = document.createElement("h3");
       name.textContent = player.name;
+
+      const id = document.createElement("p");
       id.textContent = player.playerId;
 
-      card.append(name, id);
+      card.append(img, name, id);
       list.appendChild(card);
     });
   })
@@ -455,5 +507,6 @@ fetch(API_URL)
     document.getElementById("player-list").textContent =
       "Unable to load players.";
   });
-</script></body>
+</script > 
+</body>
 </html>
