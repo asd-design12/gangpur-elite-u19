@@ -5,22 +5,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>GANGPUR ELITE U-19 LEAGUE | Official</title>
-
-<meta name="description" content="Official website of Gangpur Elite U-19 League. Young Talent. One Vision. Excellence.">
-<meta name="keywords" content="Gangpur Elite, Gangpur Elite U19 League, Under 19 Cricket, Gangpur Cricket">
+<title>GANGPUR ELITE LEAGUE | Official Website</title>
+<meta name="description" content="Official website of Gangpur Elite League. Young Talent. One Vision. Excellence.">
+<meta name="keywords" content="Gangpur Elite League, Gangpur Cricket, Under 19 Cricket League">
 <meta name="theme-color" content="#09152e">
 
 <style>
 :root {
   --navy: #09152e;
-  --navy-light: #122448;
-  --card: #14294f;
+  --navy2: #102244;
+  --card: #162c52;
   --blue: #2878ff;
-  --blue-light: #68a5ff;
+  --light: #68a5ff;
   --white: #f5f8ff;
-  --muted: #aab8d2;
-  --border: rgba(104,165,255,.23);
+  --muted: #b2bfd7;
+  --border: rgba(104,165,255,.25);
 }
 
 * {
@@ -51,172 +50,167 @@ header {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(9,21,46,.97);
-  border-bottom: 1px solid var(--border);
+  width: 100%;
   padding: 12px 6%;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   gap: 15px;
-  backdrop-filter: blur(15px);
+  background: rgba(9,21,46,.97);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(14px);
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 11px;
+  gap: 12px;
   min-width: 0;
 }
 
 .brand img {
   width: 49px;
   height: 49px;
-  object-fit: contain;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--light);
+  background: #000;
+  padding: 2px;
+  flex-shrink: 0;
 }
 
 .brand h2 {
+  color: white;
   font-size: 16px;
-  letter-spacing: 1px;
+  font-weight: 900;
+  letter-spacing: .7px;
   white-space: nowrap;
 }
 
 .highlight {
-  color: var(--blue-light);
+  color: var(--light);
 }
 
 nav {
   display: flex;
   align-items: center;
-  gap: 23px;
+  gap: 22px;
 }
 
 nav a {
-  color: #dce7ff;
+  color: #e2eaff;
   text-decoration: none;
-  font-size: 13px;
-  font-weight: bold;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .5px;
   transition: .25s;
 }
 
 nav a:hover {
-  color: var(--blue-light);
+  color: var(--light);
 }
 
 .menu-btn {
   display: none;
-  border: 1px solid var(--border);
+  padding: 6px 13px;
   color: white;
-  background: var(--navy-light);
+  background: var(--navy2);
+  border: 1px solid var(--border);
   border-radius: 8px;
   font-size: 23px;
-  padding: 5px 13px;
   cursor: pointer;
 }
 
 /* HERO */
 
 .hero {
-  min-height: 600px;
-  padding: 75px 20px;
+  min-height: 570px;
+  padding: 90px 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
+  position: relative;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 50% 25%, #1c478e 0%, transparent 55%),
-    linear-gradient(145deg,#122448,#09152e 75%);
-  position: relative;
-}
-
-.hero::before,
-.hero::after {
-  content: "";
-  position: absolute;
-  border: 1px solid rgba(104,165,255,.13);
-  border-radius: 50%;
-  width: 330px;
-  height: 330px;
-  pointer-events: none;
+    radial-gradient(ellipse at 50% 30%, #204d94 0%, transparent 57%),
+    linear-gradient(145deg, #122448, #09152e 78%);
 }
 
 .hero::before {
-  box-shadow: 0 0 0 50px rgba(104,165,255,.035),
-              0 0 0 100px rgba(104,165,255,.025);
+  content: "";
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(104,165,255,.14);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 50px rgba(104,165,255,.035),
+    0 0 0 100px rgba(104,165,255,.025);
+  pointer-events: none;
 }
 
-.hero::after {
-  width: 500px;
-  height: 500px;
-  opacity: .5;
-}
-
-.hero > * {
+.hero-content {
   position: relative;
   z-index: 1;
-}
-
-.hero-logo {
-  width: 170px;
-  height: 170px;
-  object-fit: contain;
-  margin-bottom: 22px;
-  filter: drop-shadow(0 10px 25px rgba(40,120,255,.3));
+  max-width: 900px;
 }
 
 .hero-tag {
-  color: var(--blue-light);
-  letter-spacing: 4px;
+  color: var(--light);
   font-size: 12px;
-  font-weight: bold;
-  margin-bottom: 17px;
+  font-weight: 900;
+  letter-spacing: 4px;
+  margin-bottom: 22px;
 }
 
 .hero h1 {
-  font-size: clamp(35px,7vw,68px);
-  font-weight: 900;
-  line-height: 1.13;
-  letter-spacing: 1.5px;
+  font-size: clamp(37px, 7vw, 72px);
+  font-weight: 1000;
+  line-height: 1.12;
+  letter-spacing: 1px;
+  text-transform: uppercase;
 }
 
 .hero p {
-  color: #c4d1e9;
-  font-size: 16px;
-  margin-top: 19px;
+  color: #d1dcf1;
+  font-size: 17px;
+  font-weight: 700;
+  margin-top: 22px;
   letter-spacing: .5px;
 }
 
 .hero-buttons {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 13px;
-  margin-top: 30px;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
 }
 
 .primary-btn,
 .secondary-btn {
   display: inline-block;
+  padding: 15px 27px;
+  border-radius: 7px;
   text-decoration: none;
-  padding: 13px 25px;
-  border-radius: 6px;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 1px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: .8px;
   transition: .3s;
 }
 
 .primary-btn {
   color: white;
   background: var(--blue);
-  box-shadow: 0 8px 25px rgba(40,120,255,.25);
+  box-shadow: 0 8px 25px rgba(40,120,255,.3);
 }
 
 .secondary-btn {
-  color: var(--blue-light);
+  color: var(--light);
   border: 1px solid var(--blue);
-  background: transparent;
+  background: rgba(9,21,46,.3);
 }
 
 .primary-btn:hover {
@@ -225,28 +219,30 @@ nav a:hover {
 }
 
 .secondary-btn:hover {
-  background: rgba(40,120,255,.13);
+  background: rgba(40,120,255,.15);
+  transform: translateY(-3px);
 }
 
-/* SECTION COMMON */
+/* COMMON SECTION */
 
 section {
-  padding: 75px 7%;
+  padding: 78px 7%;
 }
 
 .section-title {
   text-align: center;
-  font-size: clamp(25px,4vw,34px);
+  font-size: clamp(27px, 4vw, 36px);
   font-weight: 900;
-  letter-spacing: 1px;
-  margin-bottom: 9px;
+  letter-spacing: .7px;
+  margin-bottom: 10px;
 }
 
 .section-subtitle {
   text-align: center;
   color: var(--muted);
   font-size: 14px;
-  margin-bottom: 38px;
+  font-weight: 600;
+  margin-bottom: 40px;
 }
 
 /* ABOUT */
@@ -259,9 +255,10 @@ section {
   max-width: 850px;
   margin: auto;
   text-align: center;
-  color: #c3cee2;
+  color: #d0daed;
+  font-size: 16px;
+  font-weight: 600;
   line-height: 2;
-  font-size: 15px;
 }
 
 /* SEASON */
@@ -272,58 +269,62 @@ section {
 
 .season-banner {
   max-width: 1000px;
-  margin: 0 auto 25px;
-  padding: 24px;
+  margin: 0 auto 23px;
+  padding: 25px 15px;
   text-align: center;
   border: 1px solid var(--border);
-  border-radius: 12px;
-  background: linear-gradient(120deg,#173668,#102448);
+  border-radius: 13px;
+  background: linear-gradient(120deg, #193a72, #102448);
 }
 
 .season-banner h3 {
-  font-size: 23px;
-  letter-spacing: 1px;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: .8px;
 }
 
 .season-banner p {
-  color: #c5d7f7;
-  font-size: 13px;
+  color: #d1e1ff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
   margin-top: 5px;
 }
 
 .season-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px,1fr));
+  gap: 18px;
   max-width: 1000px;
   margin: auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
-  gap: 17px;
 }
 
 .info-card {
-  padding: 25px 15px;
+  padding: 27px 15px;
   text-align: center;
-  border-radius: 11px;
+  border-radius: 12px;
   border: 1px solid var(--border);
-  background: linear-gradient(145deg,#172d56,#10203f);
+  background: linear-gradient(145deg,#172e59,#10203f);
   transition: .3s;
 }
 
 .info-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
   border-color: var(--blue);
 }
 
 .info-card h3 {
-  color: var(--blue-light);
+  color: var(--light);
   font-size: 12px;
+  font-weight: 900;
   letter-spacing: 2px;
-  margin-bottom: 9px;
+  margin-bottom: 10px;
 }
 
 .info-card p {
   color: white;
-  font-weight: bold;
-  font-size: 17px;
+  font-size: 18px;
+  font-weight: 900;
 }
 
 /* APPROVED PLAYERS */
@@ -331,10 +332,10 @@ section {
 .players-section {
   max-width: 1050px;
   margin: 60px auto 0;
-  padding: 40px 22px;
+  padding: 42px 22px;
   border: 1px solid var(--border);
-  border-radius: 15px;
-  background: linear-gradient(145deg,#12274c,#0e1b37);
+  border-radius: 16px;
+  background: linear-gradient(145deg,#14294f,#0d1b38);
 }
 
 .player-grid {
@@ -346,7 +347,7 @@ section {
 .player-card {
   padding: 12px;
   text-align: center;
-  background: #172c52;
+  background: #192f56;
   border: 1px solid var(--border);
   border-radius: 12px;
   transition: .3s;
@@ -356,28 +357,29 @@ section {
 .player-card:hover {
   transform: translateY(-5px);
   border-color: var(--blue);
-  box-shadow: 0 10px 25px rgba(0,0,0,.2);
+  box-shadow: 0 10px 25px rgba(0,0,0,.25);
 }
 
 .player-card img {
   width: 100%;
   height: 205px;
   object-fit: cover;
-  border-radius: 8px;
+  border-radius: 9px;
   background: #20375f;
 }
 
 .player-card h3 {
   color: white;
   font-size: 17px;
-  margin-top: 11px;
+  font-weight: 900;
+  margin-top: 12px;
   overflow-wrap: anywhere;
 }
 
 .player-card p {
-  color: var(--blue-light);
-  font-size: 11px;
-  font-weight: bold;
+  color: var(--light);
+  font-size: 12px;
+  font-weight: 800;
   margin-top: 4px;
 }
 
@@ -387,15 +389,16 @@ section {
   align-items: center;
   justify-content: center;
   background: #20375f;
-  border-radius: 8px;
+  border-radius: 9px;
+  color: var(--light);
   font-size: 42px;
-  color: var(--blue-light);
 }
 
 .player-message {
   grid-column: 1/-1;
   text-align: center;
   color: var(--muted);
+  font-weight: 700;
   padding: 25px 10px;
 }
 
@@ -408,22 +411,24 @@ section {
 .update-card {
   max-width: 760px;
   margin: auto;
-  padding: 27px;
+  padding: 28px;
   background: #15294d;
   border: 1px solid var(--border);
-  border-left: 4px solid var(--blue);
-  border-radius: 10px;
+  border-left: 5px solid var(--blue);
+  border-radius: 11px;
 }
 
 .update-card h3 {
-  color: var(--blue-light);
-  margin-bottom: 8px;
-  font-size: 19px;
+  color: var(--light);
+  font-size: 20px;
+  font-weight: 900;
+  margin-bottom: 10px;
 }
 
 .update-card p {
-  color: #c0cce0;
+  color: #c5d1e5;
   font-size: 14px;
+  font-weight: 600;
 }
 
 /* REGISTRATION */
@@ -431,22 +436,24 @@ section {
 .registration-box {
   max-width: 700px;
   margin: auto;
-  padding: 38px 20px;
+  padding: 40px 20px;
   text-align: center;
   border: 1px solid var(--border);
-  border-radius: 13px;
-  background: linear-gradient(145deg,#172d56,#10203f);
+  border-radius: 14px;
+  background: linear-gradient(145deg,#172e59,#10203f);
 }
 
 .registration-box h3 {
-  color: var(--blue-light);
-  font-size: 23px;
-  margin-bottom: 10px;
+  color: var(--light);
+  font-size: 24px;
+  font-weight: 900;
+  margin-bottom: 12px;
 }
 
 .registration-box p {
   color: var(--muted);
   font-size: 14px;
+  font-weight: 600;
 }
 
 /* CONTACT */
@@ -459,19 +466,20 @@ section {
 .contact p {
   color: var(--muted);
   font-size: 14px;
+  font-weight: 600;
 }
 
 .facebook-btn {
   display: inline-block;
-  margin-top: 20px;
-  padding: 13px 26px;
-  border-radius: 6px;
+  margin-top: 22px;
+  padding: 14px 28px;
   background: var(--blue);
   color: white;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 1px;
+  border-radius: 7px;
   text-decoration: none;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
   transition: .3s;
 }
 
@@ -483,28 +491,31 @@ section {
 /* FOOTER */
 
 footer {
-  padding: 25px 15px;
+  padding: 26px 15px;
   text-align: center;
   background: #071027;
   border-top: 1px solid var(--border);
-  color: #91a3c5;
+  color: #a4b5d3;
   font-size: 12px;
+  font-weight: 700;
 }
 
 /* MOBILE */
 
 @media(max-width:700px) {
+
   header {
     padding: 11px 5%;
   }
 
   .brand img {
-    width: 43px;
-    height: 43px;
+    width: 47px;
+    height: 47px;
   }
 
   .brand h2 {
     font-size: 14px;
+    letter-spacing: .3px;
   }
 
   .menu-btn {
@@ -517,7 +528,7 @@ footer {
     top: 100%;
     left: 0;
     width: 100%;
-    padding: 16px 6%;
+    padding: 12px 6%;
     background: #0d1b38;
     border-bottom: 1px solid var(--border);
     flex-direction: column;
@@ -529,27 +540,37 @@ footer {
   }
 
   nav a {
-    padding: 12px 5px;
-    border-bottom: 1px solid rgba(255,255,255,.07);
+    padding: 13px 5px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    font-size: 13px;
   }
 
   .hero {
-    min-height: 520px;
-    padding: 65px 16px;
-  }
-
-  .hero-logo {
-    width: 140px;
-    height: 140px;
+    min-height: 500px;
+    padding: 75px 16px;
   }
 
   .hero-tag {
     font-size: 10px;
-    letter-spacing: 3px;
+    letter-spacing: 2.5px;
+  }
+
+  .hero h1 {
+    font-size: clamp(35px,9vw,52px);
   }
 
   .hero p {
     font-size: 14px;
+  }
+
+  .hero-buttons {
+    gap: 11px;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    padding: 14px 17px;
+    font-size: 11px;
   }
 
   section {
@@ -557,7 +578,7 @@ footer {
   }
 
   .players-section {
-    padding: 30px 13px;
+    padding: 32px 13px;
   }
 
   .player-grid {
@@ -579,7 +600,7 @@ footer {
   }
 
   .season-banner {
-    padding: 20px 12px;
+    padding: 20px 10px;
   }
 }
 
@@ -598,14 +619,17 @@ footer {
 
 <body>
 
+<!-- HEADER -->
+
 <header>
+
   <div class="brand">
-    <img src="logo.png" alt="Gangpur Elite Logo">
-    <h2>GANGPUR <span class="highlight">ELITE</span></h2>
+    <img src="logo.png" alt="Gangpur Elite League Logo">
+    <h2>GANGPUR <span class="highlight">ELITE LEAGUE</span></h2>
   </div>
 
   <button class="menu-btn" id="menu-btn"
-    aria-label="Open navigation menu"
+    aria-label="Open menu"
     aria-expanded="false">☰</button>
 
   <nav id="main-nav">
@@ -615,6 +639,7 @@ footer {
     <a href="#updates">UPDATES</a>
     <a href="#contact">CONTACT</a>
   </nav>
+
 </header>
 
 <main>
@@ -623,28 +648,29 @@ footer {
 
 <section class="hero" id="home">
 
-  <img class="hero-logo" src="logo.png"
-    alt="Gangpur Elite U-19 League">
+  <div class="hero-content">
 
-  <div class="hero-tag">
-    OFFICIAL UNDER-19 CRICKET LEAGUE
-  </div>
+    <div class="hero-tag">
+      OFFICIAL UNDER-19 CRICKET LEAGUE
+    </div>
 
-  <h1>
-    GANGPUR <span class="highlight">ELITE</span><br>
-    U-19 LEAGUE
-  </h1>
+    <h1>
+      GANGPUR <span class="highlight">ELITE</span><br>
+      LEAGUE
+    </h1>
 
-  <p>Young Talent. One Vision. Excellence.</p>
+    <p>Young Talent. One Vision. Excellence.</p>
 
-  <div class="hero-buttons">
-    <a href="#season" class="primary-btn">
-      EXPLORE SEASON 1
-    </a>
+    <div class="hero-buttons">
+      <a href="#season" class="primary-btn">
+        EXPLORE SEASON 1
+      </a>
 
-    <a href="#updates" class="secondary-btn">
-      LATEST UPDATES
-    </a>
+      <a href="#updates" class="secondary-btn">
+        LATEST UPDATES
+      </a>
+    </div>
+
   </div>
 
 </section>
@@ -662,12 +688,12 @@ footer {
   </p>
 
   <div class="about-content">
-    Gangpur Elite U-19 League is a platform dedicated to
+    Gangpur Elite League is a platform dedicated to
     young cricketing talent.
 
-    Our vision is to encourage emerging players, promote
-    competitive cricket and create opportunities for the
-    next generation of cricketers.
+    Our vision is to encourage emerging players,
+    promote competitive cricket and create opportunities
+    for the next generation of cricketers.
 
     <br><br>
 
@@ -689,7 +715,7 @@ footer {
   </p>
 
   <div class="season-banner">
-    <h3>GANGPUR ELITE U-19 LEAGUE</h3>
+    <h3>GANGPUR ELITE LEAGUE</h3>
     <p>SEASON 1 · OFFICIAL LEAGUE</p>
   </div>
 
@@ -752,13 +778,15 @@ footer {
   </p>
 
   <div class="update-card">
+
     <h3>Season 1 – Coming Soon</h3>
 
     <p>
-      Gangpur Elite U-19 League Season 1 is coming soon.
+      Gangpur Elite League Season 1 is coming soon.
       Official tournament details and important announcements
       will be published through our official channels.
     </p>
+
   </div>
 
 </section>
@@ -776,12 +804,14 @@ footer {
   </p>
 
   <div class="registration-box">
+
     <h3>REGISTRATION COMING SOON</h3>
 
     <p>
       Player registration has not started yet.
       Stay connected for official announcements.
     </p>
+
   </div>
 
 </section>
@@ -811,28 +841,35 @@ footer {
 </main>
 
 <footer>
-  © GANGPUR ELITE U-19 LEAGUE. ALL RIGHTS RESERVED.
+  © GANGPUR ELITE LEAGUE. ALL RIGHTS RESERVED.
 </footer>
 
 <script>
 
-/* MOBILE NAVIGATION */
+/* MOBILE MENU */
 
 const menuBtn = document.getElementById("menu-btn");
 const mainNav = document.getElementById("main-nav");
 
 menuBtn.addEventListener("click", () => {
+
   const isOpen = mainNav.classList.toggle("open");
+
   menuBtn.setAttribute("aria-expanded", String(isOpen));
   menuBtn.textContent = isOpen ? "✕" : "☰";
+
 });
 
 mainNav.querySelectorAll("a").forEach(link => {
+
   link.addEventListener("click", () => {
+
     mainNav.classList.remove("open");
     menuBtn.setAttribute("aria-expanded", "false");
     menuBtn.textContent = "☰";
+
   });
+
 });
 
 /* GOOGLE SHEETS PLAYER DATABASE */
@@ -843,12 +880,15 @@ const API_URL =
 const playerList = document.getElementById("player-list");
 
 fetch(API_URL)
+
   .then(response => {
+
     if (!response.ok) {
       throw new Error("API request failed");
     }
 
     return response.json();
+
   })
 
   .then(players => {
@@ -856,9 +896,12 @@ fetch(API_URL)
     playerList.innerHTML = "";
 
     if (!Array.isArray(players) || players.length === 0) {
+
       playerList.innerHTML =
         '<p class="player-message">No approved players yet.</p>';
+
       return;
+
     }
 
     players.forEach(player => {
@@ -882,9 +925,11 @@ fetch(API_URL)
           fileIdMatch[0] + "&sz=w600";
 
         img.onerror = () => {
+
           img.remove();
           photoBox.className = "player-placeholder";
           photoBox.textContent = "🏏";
+
         };
 
         photoBox.appendChild(img);
